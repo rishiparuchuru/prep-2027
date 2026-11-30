@@ -4,7 +4,7 @@ Tracking my Data Structures & Algorithms practice in Java on [LeetCode](https://
 
 ## Progress Summary
 
-- **Total Problems Solved:** 13
+- **Total Problems Solved:** 14
 - **Primary Language:** Java
 - **Topics Covered:** Warmup, Arrays, Counting
 
