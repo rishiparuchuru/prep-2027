@@ -4,7 +4,7 @@ Tracking my Data Structures & Algorithms practice in Java on [LeetCode](https://
 
 ## Progress Summary
 
-- **Total Problems Solved:** 13
+- **Total Problems Solved:** 14
 - **Primary Language:** Java
 - **Topics Covered:** Warmup, Arrays, Counting
 
@@ -32,5 +32,5 @@ Tracking my Data Structures & Algorithms practice in Java on [LeetCode](https://
 | 2026-11-29 | 3658 | GCD of Odd and Even Sums | `arrays` | [Java (v1)](./arrays/LC3658_GCDofodd.java) / [Java (v2)](./arrays/LC3658_GCDofODDn.java) |
 | 2026-11-29 | 3783 | Mirror Distance of an Integer | `arrays` | [Java](./arrays/LC3783_Mirrordistance.java) |
 | 2026-11-29 | 3945 | Digit Frequency | `arrays` | [Java](./arrays/LC3945_Digitfrequency.java) |
-| 2026-11-30 | 1512 | Numberofgoodpairs | `counting` | [Java](./counting/LC1512_Numberofgoodpairs.java) |
-| 2026-11-30 | 3467 | Transformarray | `counting` | [Java](./counting/LC3467_Transformarray.java) |
+| 2026-11-30 | 1512 | Number of good pairs | `counting` | [Java](./counting/LC1512_Numberofgoodpairs.java) |
+| 2026-11-30 | 3467 | Transform array | `counting` | [Java](./counting/LC3467_Transformarray.java) |
