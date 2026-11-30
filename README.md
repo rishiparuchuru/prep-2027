@@ -18,18 +18,18 @@ Tracking my Data Structures & Algorithms practice in Java on [LeetCode](https://
 
 ## Solved Problems
 
-| # | Problem | Topic | Solution |
-| :---: | :--- | :--- | :---: |
-| 1512 | Number of Good Pairs | `counting` | [Java](./counting/LC1512_Numberofgoodparis.java) |
-| 1920 | Build Array from Permutation | `arrays` | [Java](./arrays/LC1920_BuildArray.java) |
-| 2490 | Circular Sentence / Convert Temperature | `arrays` | [Java](./arrays/LC2490_Converttemp.java) |
-| 2769 | Find the Maximum Achievable Number | `arrays` | [Java](./arrays/LC2769_MaxAchievable.java) |
-| 2894 | Divisible and Non-divisible Sums Difference | `arrays` | [Java](./arrays/LC2894_Dsumdifference.java) |
-| 3190 | Find Minimum Operations to Make All Elements Divisible by Three | `arrays` | [Java](./arrays/LC3190_Minoptodvdby3.java) |
-| 3360 | Stone Removal Game | `00-warmup` | [Java](./00-warmup/LC3360_StoneRemovalGame.java) |
-| 3512 | Minimum Operations to Make Array Sum Divisible by K | `arrays` | [Java](./arrays/LC3512_Minimumoperations.java) |
-| 3658 | GCD of Odd and Even Sums | `arrays` | [Java (v1)](./arrays/LC3658_GCDofodd.java) / [Java (v2)](./arrays/LC3658_GCDofODDn.java) |
-| 3783 | Mirror Distance of an Integer | `arrays` | [Java](./arrays/LC3783_Mirrordistance.java) |
-| 3898 | Find the Degree of Each Vertex | `arrays` | [Java](./arrays/LC3898_Finddegree.java) |
-| 3925 | Concatenate Array | `arrays` | [Java](./arrays/LC3925_Concatenetearray.java) |
-| 3945 | Digit Frequency | `arrays` | [Java](./arrays/LC3945_Digitfrequency.java) |
+| Date | # | Problem | Topic | Solution |
+| :---: | :---: | :--- | :--- | :---: |
+| 2026-11-26 | 3360 | Stone Removal Game | `00-warmup` | [Java](./00-warmup/LC3360_StoneRemovalGame.java) |
+| 2026-11-27 | 3898 | Find the Degree of Each Vertex | `arrays` | [Java](./arrays/LC3898_Finddegree.java) |
+| 2026-11-28 | 1920 | Build Array from Permutation | `arrays` | [Java](./arrays/LC1920_BuildArray.java) |
+| 2026-11-28 | 2769 | Find the Maximum Achievable Number | `arrays` | [Java](./arrays/LC2769_MaxAchievable.java) |
+| 2026-11-28 | 3512 | Minimum Operations to Make Array Sum Divisible by K | `arrays` | [Java](./arrays/LC3512_Minimumoperations.java) |
+| 2026-11-28 | 3925 | Concatenate Array | `arrays` | [Java](./arrays/LC3925_Concatenetearray.java) |
+| 2026-11-29 | 2490 | Circular Sentence / Convert Temperature | `arrays` | [Java](./arrays/LC2490_Converttemp.java) |
+| 2026-11-29 | 2894 | Divisible and Non-divisible Sums Difference | `arrays` | [Java](./arrays/LC2894_Dsumdifference.java) |
+| 2026-11-29 | 3190 | Find Minimum Operations to Make All Elements Divisible by Three | `arrays` | [Java](./arrays/LC3190_Minoptodvdby3.java) |
+| 2026-11-29 | 3658 | GCD of Odd and Even Sums | `arrays` | [Java (v1)](./arrays/LC3658_GCDofodd.java) / [Java (v2)](./arrays/LC3658_GCDofODDn.java) |
+| 2026-11-29 | 3783 | Mirror Distance of an Integer | `arrays` | [Java](./arrays/LC3783_Mirrordistance.java) |
+| 2026-11-29 | 3945 | Digit Frequency | `arrays` | [Java](./arrays/LC3945_Digitfrequency.java) |
+| 2026-11-30 | 1512 | Number of Good Pairs | `counting` | [Java](./counting/LC1512_Numberofgoodparis.java) |
