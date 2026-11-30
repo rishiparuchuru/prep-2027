@@ -1,11 +1,35 @@
-# prep-2027
-# Placement Prep 2027
+# Prep 2027 — Java DSA & Placement Prep
 
-Java DSA solutions, core CS notes, and backend projects built during my 15-day placement sprint.
+Tracking my Data Structures & Algorithms practice in Java on [LeetCode](https://leetcode.com/u/Rishi__284/) for 2027 campus placements.
 
-## DSA Progress
+## Progress Summary
 
-| Pattern / Topic | Problem | Difficulty | Solution |
-| :--- | :--- | :--- | :--- |
-| Warmups | [3360. Stone Removal Game](https://leetcode.com/problems/                   stone-removal-game/)    Easy | [Java](./dsa/warmups/LC3360_StoneRemovalGame.java) |
-| Warmups | [3898. Find the Degree of Each Vertex](https://leetcode.com/problems/find-the-degree-of-each-vertex/) | Easy | [Java](./dsa/warmups/LC3898_FindDegreeOfEachVertex.java) |
+- **Total Problems Solved:** 13
+- **Primary Language:** Java
+- **Topics Covered:** Warmup, Arrays, Counting
+
+| Topic / Folder | Solved |
+| :--- | :---: |
+| `00-warmup` | 1 |
+| `arrays` | 11 |
+| `counting` | 1 |
+
+---
+
+## Solved Problems
+
+| # | Problem | Topic | Solution |
+| :---: | :--- | :--- | :---: |
+| 1512 | Number of Good Pairs | `counting` | [Java](./counting/LC1512_Numberofgoodparis.java) |
+| 1920 | Build Array from Permutation | `arrays` | [Java](./arrays/LC1920_BuildArray.java) |
+| 2490 | Circular Sentence / Convert Temperature | `arrays` | [Java](./arrays/LC2490_Converttemp.java) |
+| 2769 | Find the Maximum Achievable Number | `arrays` | [Java](./arrays/LC2769_MaxAchievable.java) |
+| 2894 | Divisible and Non-divisible Sums Difference | `arrays` | [Java](./arrays/LC2894_Dsumdifference.java) |
+| 3190 | Find Minimum Operations to Make All Elements Divisible by Three | `arrays` | [Java](./arrays/LC3190_Minoptodvdby3.java) |
+| 3360 | Stone Removal Game | `00-warmup` | [Java](./00-warmup/LC3360_StoneRemovalGame.java) |
+| 3512 | Minimum Operations to Make Array Sum Divisible by K | `arrays` | [Java](./arrays/LC3512_Minimumoperations.java) |
+| 3658 | GCD of Odd and Even Sums | `arrays` | [Java (v1)](./arrays/LC3658_GCDofodd.java) / [Java (v2)](./arrays/LC3658_GCDofODDn.java) |
+| 3783 | Mirror Distance of an Integer | `arrays` | [Java](./arrays/LC3783_Mirrordistance.java) |
+| 3898 | Find the Degree of Each Vertex | `arrays` | [Java](./arrays/LC3898_Finddegree.java) |
+| 3925 | Concatenate Array | `arrays` | [Java](./arrays/LC3925_Concatenetearray.java) |
+| 3945 | Digit Frequency | `arrays` | [Java](./arrays/LC3945_Digitfrequency.java) |
