@@ -34,3 +34,5 @@ Tracking my Data Structures & Algorithms practice in Java on [LeetCode](https://
 | 2026-11-29 | 3945 | Digit Frequency | `arrays` | [Java](./arrays/LC3945_Digitfrequency.java) |
 | 2026-11-30 | 1512 | Numberofgoodpairs | `counting` | [Java](./counting/LC1512_Numberofgoodpairs.java) |
 | 2026-11-30 | 3467 | Transformarray | `counting` | [Java](./counting/LC3467_Transformarray.java) |
+| 2026-12-01 | 2011 | Valueafteroprtns | `arrays` | [Java](./arrays/LC2011_Valueafteroprtns.java) |
+| 2026-12-01 | 3668 | Restoringorder | `arrays` | [Java](./arrays/LC3668_Restoringorder.java) |
